@@ -97,7 +97,7 @@ async def _login_with_qq(bot: Bot, ev: Event) -> Optional[UserData]:
     img = base64.b64decode(imagebase64)
     await bot.send(
         [
-            Message(type="text", data="请打开手机qq使用摄像头扫码"),
+            Message(type="text", data="烦请使用两个设备，打开手机qq使用摄像头扫码，手机扫手机或者手机扫电脑"),
             Message(type="image", data=img),
         ],
         at_sender=True,

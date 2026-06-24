@@ -28,7 +28,7 @@ df_pa = SV("三角洲仓库")
 
 
 @df_day.on_command(("日报"), block=True)
-@df_info.on_command(("信息", "查询"), block=True)
+@df_info.on_command(("信息", "查询", "cx"), block=True)
 async def login(bot: Bot, ev: Event):
     logger.info("[DF]正在执行三角洲信息功能")
     user_id = await get_user_id(ev)
